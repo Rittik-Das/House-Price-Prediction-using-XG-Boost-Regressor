@@ -1,0 +1,45 @@
+{
+  "model_type": "TransformedTargetRegressor(Pipeline(TargetEncoder + XGBRegressor))",
+  "target_transform": "log1p / expm1",
+  "interval_80pct_multipliers": [
+    0.8394,
+    1.1849
+  ],
+  "test_interval_coverage": 0.8037,
+  "test_metrics": {
+    "MAE": 58983.6191,
+    "RMSE": 104481.337,
+    "MAPE %": 11.0485,
+    "R2": 0.9218
+  },
+  "feature_columns": [
+    "bedrooms",
+    "bathrooms",
+    "sqft_living",
+    "sqft_lot",
+    "floors",
+    "waterfront",
+    "view",
+    "condition",
+    "grade",
+    "sqft_above",
+    "sqft_basement",
+    "yr_built",
+    "yr_renovated",
+    "zipcode",
+    "lat",
+    "long",
+    "sqft_living15",
+    "sqft_lot15",
+    "sale_year",
+    "sale_month",
+    "house_age",
+    "is_renovated",
+    "years_since_update",
+    "basement_ratio",
+    "living_lot_ratio",
+    "living_vs_neighbors",
+    "dist_seattle_km",
+    "dist_bellevue_km"
+  ]
+}
