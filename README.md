@@ -34,8 +34,7 @@ House-Price-Prediction-using-XG-Boost-Regressor/
 │   └── house_price_model.pkl
 ├── notebooks/
 │   ├── 01_exploratory_data_analysis.ipynb
-│   ├── 02_feature_engineering_and_modeling.ipynb
-│   └── House_Price_Prediction_XGBoost.ipynb
+│   └── 02_feature_engineering_and_modeling.ipynb
 ├── references/
 │   ├── problem_statement.md
 │   ├── project_workflow.png
